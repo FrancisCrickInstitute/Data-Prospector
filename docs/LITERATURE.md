@@ -106,13 +106,20 @@ preprocessing (rev. 81, Live Issue 39, Live Issue 38).
   `explorations/` follow-up pattern (see `explorations/cellsurvey/vascular_proximity.py`), not the
   core pipeline design — a separate use case from the two above.
 
-- **Open-Ended Scientific Discovery and the Social Dynamics of Evolving Agent Networks** (van der
-  Schaar lab) — code: [ASCollab](https://github.com/vanderschaarlab/Ascollab-Discovery-Platform)
-  (Apache-2.0; software authors per its `CITATION.cff`: T. Liu, S. Ruhrberg Estévez, R. Davis).
-  Venue/DOI not yet recorded — the repo's citation file names the paper but gives neither. Added
-  2026-11-13 from the repo's README and `docs/how_it_works.md` only; **the paper itself has not been
-  read yet.** The paper's senior author is now at the Crick, so this is also a local contact, not just
-  prior art (also noted in `README.md`'s "Related work").
+- **Liu, T., Ruhrberg Estévez, S., Davis, R., Sheridan, R. M., Bentley, D., & van der Schaar, M.
+  (2026). Open-Ended Scientific Discovery and the Social Dynamics of Evolving Agent Networks.**
+  NeurIPS 2026 poster (Sydney, 10 Dec 2026) — not yet a published paper.
+  [Poster page](https://neurips.cc/virtual/2026/loc/sydney/poster/150676) ·
+  [OpenReview](https://openreview.net/forum?id=gLFhs8AKyU) ·
+  code: [ASCollab](https://github.com/vanderschaarlab/Ascollab-Discovery-Platform) (Apache-2.0).
+  Added 2026-11-13 from the poster abstract, the repo's README and `docs/how_it_works.md` only; **the
+  submission itself has not been read yet** (OpenReview may carry the PDF). The abstract reports
+  experiments in genomics, cell biology, and epidemiology, with discoveries judged sound/significant
+  by domain experts, and heterogeneous agents in self-organising networks outperforming fixed-workflow
+  and homogeneous baselines. Senior author Mihaela van der Schaar is now at the Crick, so this is also
+  a local contact, not just prior art (also noted in `README.md`'s "Related work"). Model hosting is
+  config-only in the repo (Azure OpenAI by default, or any OpenAI-compatible `base_url`; key-bearing
+  endpoint files are gitignored) — what the reported runs actually used needs the submission itself.
   Closest relative found so far, and architecturally the inverse of this project: a simulated
   research *community* (16 LangGraph agents × 40 rounds by default, mixed GPT-4o/GPT-5/DeepSeek, each
   with an LLM-written persona) that writes short papers backed by Docker-sandboxed code (TCGA, NHANES,
