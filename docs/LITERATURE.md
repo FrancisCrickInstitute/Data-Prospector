@@ -106,6 +106,31 @@ preprocessing (rev. 81, Live Issue 39, Live Issue 38).
   `explorations/` follow-up pattern (see `explorations/cellsurvey/vascular_proximity.py`), not the
   core pipeline design — a separate use case from the two above.
 
+- **Open-Ended Scientific Discovery and the Social Dynamics of Evolving Agent Networks** (van der
+  Schaar lab) — code: [ASCollab](https://github.com/vanderschaarlab/Ascollab-Discovery-Platform)
+  (Apache-2.0; software authors per its `CITATION.cff`: T. Liu, S. Ruhrberg Estévez, R. Davis).
+  Venue/DOI not yet recorded — the repo's citation file names the paper but gives neither. Added
+  2026-11-13 from the repo's README and `docs/how_it_works.md` only; **the paper itself has not been
+  read yet.** The paper's senior author is now at the Crick, so this is also a local contact, not just
+  prior art (also noted in `README.md`'s "Related work").
+  Closest relative found so far, and architecturally the inverse of this project: a simulated
+  research *community* (16 LangGraph agents × 40 rounds by default, mixed GPT-4o/GPT-5/DeepSeek, each
+  with an LLM-written persona) that writes short papers backed by Docker-sandboxed code (TCGA, NHANES,
+  GWAS data), peer-reviews them (support/soundness/significance/originality — close to this project's
+  insight + soundness split), and publishes the top 1/L of each round by meta-review tournament into
+  an archive whose search is citation-boosted ("citations therefore compound"). That is selection
+  pressure plus preferential attachment — the convergent dynamic `DEVELOPMENT_LOG.md` §1 inverted.
+  Their object of study is the network itself (ten ablation experiments: reviewers, memory, network
+  size, open vs. prespecified goals), not the findings.
+  **Why read it:** if its ablations measure diversity collapse / herding under that publication
+  pressure, it's direct external evidence for or against §1's rationale (the how-it-works doc
+  describes the mechanisms but reports no such measurement). Possible borrowings, none yet a
+  `BACKLOG.md` item: literature-search tools (arXiv/Europe PMC) as an anti-target-list-independent
+  grounding for non-obviousness; mixed-provider `angle_model` as a third diversity axis beside
+  `design_stances`/guiding questions; their pairwise AutoRanker as a way to compare whole galleries
+  across prompt revisions (with the usual scepticism about LLM-judge scores); and its multi-round
+  cost profile as evidence bearing on `BACKLOG.md` §7's parked deepening mode.
+
 ---
 
 *Already cited in `README.md`, not repeated here as new leads:*

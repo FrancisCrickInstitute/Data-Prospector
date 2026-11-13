@@ -73,6 +73,16 @@ grew out of an earlier "converger" design that worked the opposite way.
    end-to-end automation of AI research *(known informally as "The AI Scientist")*. *Nature*, *651*,
    914–919. https://doi.org/10.1038/s41586-026-10265-5
 
+### Related work
+
+If you're interested in this area, also see
+[ASCollab](https://github.com/vanderschaarlab/Ascollab-Discovery-Platform), the code accompanying
+*Open-Ended Scientific Discovery and the Social Dynamics of Evolving Agent Networks*, from the
+van der Schaar lab. It explores data with a simulated research community: many AI agents write
+short, code-backed papers, peer-review them, and build on each other's published work over many
+rounds. That's close to the opposite of this project's approach of keeping ideas independent and
+unfiltered (see "How it works" below), which makes it a useful comparison.
+
 ## How it works
 
 Most automated-analysis tools work like a single persistent analyst: try something, refine it,
